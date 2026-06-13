@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Signo Zodiacal</title>
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+        <div class="contenedor">
+            <h1>Signo Zodiacal</h1>
+            <form onsubmit="event.preventDefault(); mostrar();">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required> <br><br>
+                <label for="dia">Día de nacimiento:</label> <br>
+                <input type="number" id="dia" name="dia" min="1" max="31" required> <br><br>
+                <label for="mes">Mes de nacimiento:</label><br>
+                <input type="number" id="mes" name="mes" min="1" max="12" required> <br><br>
+                <label for="año">Año de nacimiento:</label><br>
+                <input type="number" id="año" name="año" min="1900" max="2023" required> <br><br>
+                <button type="submit">Ver Signo</button><br>
+            </form>
+            <div id="resultado"></div>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>
